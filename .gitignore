@@ -1,0 +1,128 @@
+# ==========================================
+# Rust / Cargo / Axum
+# ==========================================
+**/target/
+**/*.rs.bk
+Cargo.lock.msvc
+
+# ==========================================
+# Build & Output Directories (.NET / C#)
+# ==========================================
+bin/
+obj/
+out/
+log/
+logs/
+temp/
+tmp/
+publish/
+published/
+
+# Platform build artifacts (.NET)
+x64/
+x86/
+win32/
+arm/
+arm64/
+bld/
+
+# ==========================================
+# Node.js / Next.js / Frontend Assets
+# ==========================================
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js & Web Build Outputs
+.next/
+dist/
+dist-ssr/
+build/
+.vercel/
+
+# Caches & Build Logs
+.turbo/
+.vite/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# Environment & Secrets (All Stack)
+# ==========================================
+# Environment variables
+.env
+.env.*
+.env.local
+.env.development
+.env.production
+!.env.example
+!.env.template
+
+# .NET Specific sensitive settings
+appsettings.Local.json
+appsettings.Secrets.json
+appsettings.Production.json
+appsettings.Development.json
+
+# SSL Keys & Certificates
+*.pem
+*.key
+*.pfx
+
+# ==========================================
+# IDE & Code Editors
+# ==========================================
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+*.sln.iml
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains (Rider, CLion, WebStorm, RustRover)
+.idea/
+
+# ==========================================
+# Local Databases & Temporary Data
+# ==========================================
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# NuGet Packages Cache & Restore
+# ==========================================
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+
+# ==========================================
+# Operating System Files
+# ==========================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSSharedFileList

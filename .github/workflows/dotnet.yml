@@ -1,0 +1,34 @@
+name: .NET Build
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'backend/AumoBackend/**'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'backend/AumoBackend/**'
+  workflow_dispatch: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend/AumoBackend
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Restore Dependencies
+        run: dotnet restore
+
+      - name: Build .NET
+        run: dotnet build --no-restore
