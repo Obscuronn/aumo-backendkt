@@ -29,8 +29,8 @@ Ruang lingkup: ASP.NET Core dan `archiver-service` (C++) digabung menjadi satu a
 
 ## A. Fondasi
 
-- [ ] 1. Bekukan fitur .NET.
-- [ ] 2. Catat kontrak seluruh endpoint.
+- [x] 1. Bekukan fitur .NET.
+- [x] 2. Catat kontrak seluruh endpoint.
 - [ ] 3. Simpan contoh respons sebagai acuan.
 - [ ] 4. Rapikan modul Gradle.
 - [ ] 5. Atur CI.
