@@ -31,8 +31,8 @@ Ruang lingkup: ASP.NET Core dan `archiver-service` (C++) digabung menjadi satu a
 
 - [x] 1. Bekukan fitur .NET.
 - [x] 2. Catat kontrak seluruh endpoint.
-- [ ] 3. Simpan contoh respons sebagai acuan.
-- [ ] 4. Rapikan modul Gradle.
+- [x] 3. Simpan contoh respons sebagai acuan.
+- [x] 4. Rapikan modul Gradle.
 - [ ] 5. Atur CI.
 - [ ] 6. Atur konfigurasi environment.
 - [ ] 7. Siapkan logging.
@@ -129,3 +129,5 @@ Ruang lingkup: ASP.NET Core dan `archiver-service` (C++) digabung menjadi satu a
 - Risiko tertinggi: butir 18, 26–28, 48, 55, dan 59.
 - README `archiver-service` menyatakan data sumber tidak dihapus, padahal kodenya menjalankan purge secara bawaan. Kode dijadikan acuan.
 - Bila Nginx dipertahankan, lewati butir 63 dan arahkan upstream ke Ktor.
+- Migrasi EF gagal pada database kosong (`InitialCreate` membuat ulang tabel yang sudah ada). Rekaman memakai skema dari model. Contoh respons ada di `docs/contoh-respons/`.
+- Belum direkam: login Google, kurs, indikator pasar, pengaturan akun, dan jurnal pembalik yang berhasil.
