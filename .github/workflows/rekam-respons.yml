@@ -29,6 +29,20 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: "10.0.x"
+      - name: Bangun skema dari model
+        run: |
+          # Rantai migrasi gagal pada database kosong, jadi skema dibuat dari model (seperti tes).
+          INFRA=aumo-finance-main/backend/AumoBackend/AuInfrastructure
+          dotnet tool install --global dotnet-ef --version "10.*"
+          dotnet add $INFRA package Microsoft.EntityFrameworkCore.Design --version "10.*"
+          "$HOME/.dotnet/tools/dotnet-ef" dbcontext script --project $INFRA --startup-project $INFRA -o "$RUNNER_TEMP/skema.sql"
+          git checkout -- aumo-finance-main
+          psql "$PG_URL" -v ON_ERROR_STOP=1 -q -f "$RUNNER_TEMP/skema.sql"
+          psql "$PG_URL" -v ON_ERROR_STOP=1 -q -c 'create table "__EFMigrationsHistory" ("MigrationId" varchar(150) primary key, "ProductVersion" varchar(32) not null)'
+          for f in $INFRA/Migrations/2*.cs; do
+            id=$(basename "$f" .cs); case "$id" in *.Designer) continue;; esac
+            psql "$PG_URL" -q -c "insert into \"__EFMigrationsHistory\" values ('$id','10.0.0')"
+          done
       - name: Jalankan API
         run: |
           dotnet build aumo-finance-main/backend/AumoBackend/AuApi -c Release -o app

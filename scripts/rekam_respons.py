@@ -79,7 +79,7 @@ rekam("periode-buat", "POST", api + "/periods", {
     "retainedEarningsAccountCode": "301", "retainedEarningsAccountName": "Laba Ditahan"})
 daftar = rekam("periode-daftar", "GET", api + "/periods")
 rekam("periode-terbuka", "GET", api + "/periods/open-info")
-periode = int(psql('select "Id" from "AccountingPeriods" limit 1') or 0)
+periode = int(psql('select "Id" from "Periods" limit 1') or 0)
 rekam("periode-pilih", "POST", f"{api}/periods/select/{periode}")
 for kode, nama, jenis in ((401, "Pendapatan Jasa", "OperatingIncome"), (501, "Beban Listrik", "OperatingExpenses")):
     rekam(f"akun-buat-{kode}", "POST", api + "/chart-of-accounts", {"referenceNumber": kode, "accountName": nama, "type": jenis})
