@@ -36,7 +36,11 @@ jobs:
           for i in $(seq 60); do curl -sf http://localhost:5000/ && exit 0; sleep 2; done
           cat api.log; exit 1
       - name: Rekam
-        run: python3 scripts/rekam_respons.py || { tail -n 80 api.log; exit 1; }
+        run: |
+          python3 scripts/rekam_respons.py > rekam.log 2>&1 && { cat rekam.log; exit 0; }
+          cat rekam.log; tail -n 80 api.log
+          echo "::error::$( { tail -n 15 rekam.log; grep -E '\[(ERR|FTL|WRN)\]|Exception' api.log | tail -n 8; } | cut -c1-300 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"
+          exit 1
       - name: Simpan hasil ke repositori
         run: |
           git config user.name github-actions
