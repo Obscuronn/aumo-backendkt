@@ -1,3 +1,1 @@
-plugins {
-    kotlin("jvm") version "2.1.0"
-}
+// Model dan aturan domain; tanpa dependensi ke modul lain.

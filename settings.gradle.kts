@@ -6,10 +6,6 @@ pluginManagement {
     }
 }
 
-plugins {
-    kotlin("jvm") version "2.1.0" apply false
-}
-
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
