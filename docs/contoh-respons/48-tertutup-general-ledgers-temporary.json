@@ -1,0 +1,68 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/general-ledgers/temporary",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "isTemporary": true,
+    "netIncomeBeforeClosing": 190000.0,
+    "accounts": [
+      {
+        "accountId": 4,
+        "referenceNumber": 401,
+        "accountName": "Pendapatan Jasa",
+        "accountType": "OperatingIncome",
+        "type": "OperatingIncome",
+        "normalBalanceIsDebit": false,
+        "beginningBalance": 0.0,
+        "endingBalance": 240000.0,
+        "lines": [
+          {
+            "journalEntryId": 2,
+            "transactionNumber": "GJ26010002",
+            "entryDate": "2026-01-15",
+            "description": "Contoh baris",
+            "debit": 0.0,
+            "credit": 250000.0,
+            "runningBalance": 250000.0
+          },
+          {
+            "journalEntryId": 4,
+            "transactionNumber": "CE26010001",
+            "entryDate": "2026-01-20",
+            "description": "Correcting GJ26010002: Contoh koreksi - Contoh baris",
+            "debit": 10000.0,
+            "credit": 0.0,
+            "runningBalance": 240000.0
+          }
+        ]
+      },
+      {
+        "accountId": 5,
+        "referenceNumber": 501,
+        "accountName": "Beban Listrik",
+        "accountType": "OperatingExpenses",
+        "type": "OperatingExpenses",
+        "normalBalanceIsDebit": true,
+        "beginningBalance": 0.0,
+        "endingBalance": 50000.0,
+        "lines": [
+          {
+            "journalEntryId": 3,
+            "transactionNumber": "AJ26010001",
+            "entryDate": "2026-01-15",
+            "description": "Contoh baris",
+            "debit": 50000.0,
+            "credit": 0.0,
+            "runningBalance": 50000.0
+          }
+        ]
+      }
+    ]
+  }
+}

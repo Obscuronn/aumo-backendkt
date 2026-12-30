@@ -1,0 +1,20 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "rute": "/api/v1/auth/login",
+    "body": {
+      "email": "contoh@aumo.test",
+      "password": "Contoh#12345",
+      "isMobileClient": true
+    }
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "message": "Mobile login successful.",
+    "userId": "baf5965e-3519-49fc-ba12-b57e7709ce18",
+    "fullName": "contoh@aumo.test",
+    "avatarUrl": null,
+    "token": "<disamarkan>"
+  }
+}

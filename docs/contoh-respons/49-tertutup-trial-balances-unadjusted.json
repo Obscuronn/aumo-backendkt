@@ -1,0 +1,65 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/trial-balances?type=unadjusted",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "isPeriodClosed": true,
+    "reportTitle": "Neraca Saldo",
+    "type": "unadjusted",
+    "totalDebit": 1740000.0,
+    "totalCredit": 1740000.0,
+    "isBalanced": true,
+    "rows": [
+      {
+        "accountId": "00000001-0000-0000-0000-000000000000",
+        "referenceNumber": "101",
+        "accountName": "Kas",
+        "type": "Assets",
+        "role": "CashAndEquivalents",
+        "normalBalanceIsDebit": true,
+        "netBalance": 1240000.0,
+        "debit": 1240000.0,
+        "credit": 0
+      },
+      {
+        "accountId": "00000002-0000-0000-0000-000000000000",
+        "referenceNumber": "102",
+        "accountName": "Bank",
+        "type": "Assets",
+        "role": "CashAndEquivalents",
+        "normalBalanceIsDebit": true,
+        "netBalance": 500000.0,
+        "debit": 500000.0,
+        "credit": 0
+      },
+      {
+        "accountId": "00000003-0000-0000-0000-000000000000",
+        "referenceNumber": "301",
+        "accountName": "Laba Ditahan",
+        "type": "Equity",
+        "role": "RetainedEarnings",
+        "normalBalanceIsDebit": false,
+        "netBalance": 1500000.0,
+        "debit": 0,
+        "credit": 1500000.0
+      },
+      {
+        "accountId": "00000004-0000-0000-0000-000000000000",
+        "referenceNumber": "401",
+        "accountName": "Pendapatan Jasa",
+        "type": "OperatingIncome",
+        "role": "Default",
+        "normalBalanceIsDebit": false,
+        "netBalance": 240000.0,
+        "debit": 0,
+        "credit": 240000.0
+      }
+    ]
+  }
+}

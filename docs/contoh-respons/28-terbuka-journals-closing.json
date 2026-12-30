@@ -1,0 +1,16 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/journals/closing",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "message": "Accounting period is not closed yet.",
+    "isPeriodClosed": false,
+    "closingJournal": null
+  }
+}

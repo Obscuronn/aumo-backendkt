@@ -1,0 +1,12 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/journal-entry/999999",
+    "body": null
+  },
+  "status": 404,
+  "respons": {
+    "success": false,
+    "message": "Journal entry not found."
+  }
+}

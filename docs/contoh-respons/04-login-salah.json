@@ -1,0 +1,15 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "rute": "/api/v1/auth/login",
+    "body": {
+      "email": "contoh@aumo.test",
+      "password": "salah-sekali"
+    }
+  },
+  "status": 401,
+  "respons": {
+    "success": false,
+    "message": "Invalid email/username or password."
+  }
+}

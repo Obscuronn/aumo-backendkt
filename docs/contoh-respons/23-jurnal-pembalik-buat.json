@@ -1,0 +1,16 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "rute": "/api/v1/reports/journals/reversing",
+    "body": {
+      "adjustingEntryIds": [
+        3
+      ]
+    }
+  },
+  "status": 400,
+  "respons": {
+    "success": false,
+    "message": "Jurnal yang dibalik harus bertanggal sebelum awal periode terpilih."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "rute": "/api/v1/periods/close/1",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "message": "Period January 2026 has been closed. Transactions in this period are now locked."
+  }
+}

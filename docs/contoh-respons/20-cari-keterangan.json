@@ -1,0 +1,11 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/journal-entry/search-descriptions?q=Con",
+    "body": null
+  },
+  "status": 200,
+  "respons": [
+    "Contoh baris"
+  ]
+}

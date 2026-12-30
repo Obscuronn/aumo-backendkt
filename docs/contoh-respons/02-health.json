@@ -1,0 +1,14 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/health",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "status": "online",
+    "database": "connected",
+    "commit": null,
+    "timestamp": "2026-12-30T06:02:56.0893534Z"
+  }
+}

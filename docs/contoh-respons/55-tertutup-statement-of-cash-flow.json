@@ -1,0 +1,28 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/statement-of-cash-flow",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "operatingActivities": [
+      {
+        "activityType": "",
+        "description": "Net Income per Income Statement",
+        "amount": 190000.0
+      }
+    ],
+    "netCashFromOperating": 190000.0,
+    "investingActivities": [],
+    "netCashFromInvesting": 0,
+    "financingActivities": [],
+    "netCashFromFinancing": 0,
+    "netChangeInCash": 190000.0,
+    "beginningCash": 1500000.0,
+    "endingCash": 1690000.0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "rute": "/api/v1/chart-of-accounts",
+    "body": {
+      "referenceNumber": 501,
+      "accountName": "Beban Listrik",
+      "type": "OperatingExpenses"
+    }
+  },
+  "status": 200,
+  "respons": {
+    "isSuccess": true,
+    "message": "Account 'Beban Listrik' successfully created.",
+    "accountId": 5,
+    "statusCode": 200
+  }
+}

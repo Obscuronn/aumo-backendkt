@@ -1,0 +1,13 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "rute": "/api/v1/periods/select/1",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "selectedPeriodId": 1,
+    "message": "Now viewing January 2026."
+  }
+}

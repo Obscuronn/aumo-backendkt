@@ -1,0 +1,25 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "rute": "/api/v1/periods",
+    "body": {
+      "month": 1,
+      "year": 2026,
+      "setupMode": "CreateNew",
+      "cashAccountCode": "101",
+      "cashAccountName": "Kas",
+      "cashBalance": 1000000,
+      "bankAccountCode": "102",
+      "bankAccountName": "Bank",
+      "bankBalance": 500000,
+      "retainedEarningsAccountCode": "301",
+      "retainedEarningsAccountName": "Laba Ditahan"
+    }
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "message": "Period January 2026 has been opened successfully.",
+    "periodId": 1
+  }
+}

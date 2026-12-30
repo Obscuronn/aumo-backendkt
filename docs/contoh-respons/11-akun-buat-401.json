@@ -1,0 +1,18 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "rute": "/api/v1/chart-of-accounts",
+    "body": {
+      "referenceNumber": 401,
+      "accountName": "Pendapatan Jasa",
+      "type": "OperatingIncome"
+    }
+  },
+  "status": 200,
+  "respons": {
+    "isSuccess": true,
+    "message": "Account 'Pendapatan Jasa' successfully created.",
+    "accountId": 4,
+    "statusCode": 200
+  }
+}

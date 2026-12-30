@@ -1,0 +1,22 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/summary",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "data": {
+      "selectedPeriodId": 1,
+      "totalJournal": 4,
+      "activeCoa": 5,
+      "activePeriodName": "January 2026",
+      "isPeriodOpen": false
+    },
+    "totalJournal": 4,
+    "activeCoa": 5,
+    "activePeriodName": "January 2026",
+    "isPeriodOpen": false
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/dashboard?period=monthly",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "isPeriodClosed": false,
+    "totalAssets": 1690000.0,
+    "totalLiabilities": 0,
+    "totalEquity": 1500000.0,
+    "netIncome": 190000.0,
+    "totalCashOnHand": 1190000.0,
+    "totalBankBalance": 500000.0,
+    "totalAssetsMonthly": 1690000.0,
+    "totalAssetsAnnual": 1690000.0,
+    "totalCashOnHandMonthly": 1190000.0,
+    "totalCashOnHandAnnual": 1190000.0,
+    "totalBankBalanceMonthly": 500000.0,
+    "totalBankBalanceAnnual": 500000.0,
+    "totalLiabilitiesMonthly": 0,
+    "totalLiabilitiesAnnual": 0,
+    "totalAssetsCumulative": 1690000.0,
+    "totalCashOnHandCumulative": 1190000.0,
+    "totalBankBalanceCumulative": 500000.0,
+    "totalLiabilitiesCumulative": 0,
+    "totalRevenue": 240000.0,
+    "totalExpenses": 50000.0,
+    "accounts": [],
+    "cashAccounts": [
+      {
+        "accountId": "1",
+        "referenceNumber": "101",
+        "accountName": "Kas",
+        "name": "",
+        "isBank": false,
+        "balance": 1190000.0
+      }
+    ],
+    "bankAccounts": [
+      {
+        "accountId": "2",
+        "referenceNumber": "102",
+        "accountName": "Bank",
+        "name": "",
+        "isBank": true,
+        "balance": 500000.0
+      }
+    ],
+    "cashAccountsMonthly": [
+      {
+        "accountId": "1",
+        "referenceNumber": "101",
+        "accountName": "Kas",
+        "name": "",
+        "isBank": false,
+        "balance": 1190000.0
+      }
+    ],
+    "bankAccountsMonthly": [
+      {
+        "accountId": "2",
+        "referenceNumber": "102",
+        "accountName": "Bank",
+        "name": "",
+        "isBank": true,
+        "balance": 500000.0
+      }
+    ],
+    "cashAccountsAnnual": [
+      {
+        "accountId": "1",
+        "referenceNumber": "101",
+        "accountName": "Kas",
+        "name": "",
+        "isBank": false,
+        "balance": 1190000.0
+      }
+    ],
+    "bankAccountsAnnual": [
+      {
+        "accountId": "2",
+        "referenceNumber": "102",
+        "accountName": "Bank",
+        "name": "",
+        "isBank": true,
+        "balance": 500000.0
+      }
+    ],
+    "expenseAccountsList": [
+      {
+        "accountId": "5",
+        "referenceNumber": "501",
+        "accountName": "Beban Listrik",
+        "name": "",
+        "amount": 0,
+        "balance": 50000.0
+      }
+    ],
+    "chartTrend": [
+      {
+        "label": "01 Jan",
+        "period": "",
+        "revenue": 0,
+        "expense": 0,
+        "expenses": 0,
+        "net": 0
+      },
+      {
+        "label": "15 Jan",
+        "period": "",
+        "revenue": 250000.0,
+        "expense": 50000.0,
+        "expenses": 0,
+        "net": 200000.0
+      },
+      {
+        "label": "20 Jan",
+        "period": "",
+        "revenue": -10000.0,
+        "expense": 0,
+        "expenses": 0,
+        "net": -10000.0
+      }
+    ],
+    "recentEntries": []
+  }
+}

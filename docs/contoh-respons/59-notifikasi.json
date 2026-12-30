@@ -1,0 +1,9 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/notifications",
+    "body": null
+  },
+  "status": 200,
+  "respons": []
+}

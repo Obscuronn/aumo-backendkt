@@ -1,0 +1,106 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/general-ledgers/permanent",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "isTemporary": false,
+    "accounts": [
+      {
+        "accountId": 1,
+        "referenceNumber": 101,
+        "accountName": "Kas",
+        "accountType": "Assets",
+        "type": "Assets",
+        "normalBalanceIsDebit": true,
+        "beginningBalance": 0.0,
+        "endingBalance": 1190000.0,
+        "lines": [
+          {
+            "journalEntryId": 1,
+            "transactionNumber": "GJ26010001",
+            "entryDate": "2026-01-01",
+            "description": "Saldo Awal",
+            "debit": 1000000.0,
+            "credit": 0.0,
+            "runningBalance": 1000000.0
+          },
+          {
+            "journalEntryId": 2,
+            "transactionNumber": "GJ26010002",
+            "entryDate": "2026-01-15",
+            "description": "Contoh baris",
+            "debit": 250000.0,
+            "credit": 0.0,
+            "runningBalance": 1250000.0
+          },
+          {
+            "journalEntryId": 3,
+            "transactionNumber": "AJ26010001",
+            "entryDate": "2026-01-15",
+            "description": "Contoh baris",
+            "debit": 0.0,
+            "credit": 50000.0,
+            "runningBalance": 1200000.0
+          },
+          {
+            "journalEntryId": 4,
+            "transactionNumber": "CE26010001",
+            "entryDate": "2026-01-20",
+            "description": "Correcting GJ26010002: Contoh koreksi - Contoh baris",
+            "debit": 0.0,
+            "credit": 10000.0,
+            "runningBalance": 1190000.0
+          }
+        ]
+      },
+      {
+        "accountId": 2,
+        "referenceNumber": 102,
+        "accountName": "Bank",
+        "accountType": "Assets",
+        "type": "Assets",
+        "normalBalanceIsDebit": true,
+        "beginningBalance": 0.0,
+        "endingBalance": 500000.0,
+        "lines": [
+          {
+            "journalEntryId": 1,
+            "transactionNumber": "GJ26010001",
+            "entryDate": "2026-01-01",
+            "description": "Saldo Awal",
+            "debit": 500000.0,
+            "credit": 0.0,
+            "runningBalance": 500000.0
+          }
+        ]
+      },
+      {
+        "accountId": 3,
+        "referenceNumber": 301,
+        "accountName": "Laba Ditahan",
+        "accountType": "Equity",
+        "type": "Equity",
+        "normalBalanceIsDebit": false,
+        "beginningBalance": 0.0,
+        "endingBalance": 1500000.0,
+        "lines": [
+          {
+            "journalEntryId": 1,
+            "transactionNumber": "GJ26010001",
+            "entryDate": "2026-01-01",
+            "description": "Saldo Awal",
+            "debit": 0.0,
+            "credit": 1500000.0,
+            "runningBalance": 1500000.0
+          }
+        ]
+      }
+    ]
+  }
+}

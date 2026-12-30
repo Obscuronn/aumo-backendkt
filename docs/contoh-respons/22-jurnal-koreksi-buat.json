@@ -1,0 +1,35 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "rute": "/api/v1/journal-entry/2/correcting-entry",
+    "body": {
+      "entryDate": "2026-01-20T00:00:00Z",
+      "reason": "Contoh koreksi",
+      "lines": [
+        {
+          "accountId": 4,
+          "debit": 10000,
+          "credit": 0,
+          "lineDescription": "Contoh baris",
+          "lineOrder": 1
+        },
+        {
+          "accountId": 1,
+          "debit": 0,
+          "credit": 10000,
+          "lineDescription": "Contoh baris",
+          "lineOrder": 2
+        }
+      ]
+    }
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "message": "Correcting entry CE26010001 has been posted for journal entry 2.",
+    "entryId": 4,
+    "transactionNumber": "CE26010001",
+    "sourceEntryId": 2,
+    "journalType": "Correcting"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/statement-of-financial-position",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "asOfDate": "2026-01-31T00:00:00Z",
+    "isPostClosing": false,
+    "assetAccounts": [
+      {
+        "accountId": 0,
+        "referenceNumber": "101",
+        "accountName": "Kas",
+        "amount": 1190000.0
+      },
+      {
+        "accountId": 0,
+        "referenceNumber": "102",
+        "accountName": "Bank",
+        "amount": 500000.0
+      }
+    ],
+    "totalAssets": 1690000.0,
+    "liabilityAccounts": [],
+    "totalLiabilities": 0,
+    "equityAccounts": [
+      {
+        "accountId": 0,
+        "referenceNumber": "0",
+        "accountName": "Retained Earnings",
+        "amount": 1690000.0
+      }
+    ],
+    "totalEquity": 1690000.0,
+    "totalLiabilitiesAndEquity": 1690000.0,
+    "isBalanced": true
+  }
+}

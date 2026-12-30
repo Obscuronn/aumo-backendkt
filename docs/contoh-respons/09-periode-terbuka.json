@@ -1,0 +1,60 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/periods/open-info",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasExistingPermanentAccounts": true,
+    "availableCashAndBankAccounts": [
+      {
+        "id": 1,
+        "referenceNumber": 101,
+        "accountName": "Kas",
+        "type": "Assets",
+        "displayLabel": "101 - Kas"
+      },
+      {
+        "id": 2,
+        "referenceNumber": 102,
+        "accountName": "Bank",
+        "type": "Assets",
+        "displayLabel": "102 - Bank"
+      }
+    ],
+    "availableRetainedEarningsAccounts": [
+      {
+        "id": 3,
+        "referenceNumber": 301,
+        "accountName": "Laba Ditahan",
+        "type": "Equity",
+        "displayLabel": "301 - Laba Ditahan"
+      }
+    ],
+    "permanentAccounts": [
+      {
+        "id": 1,
+        "referenceNumber": 101,
+        "accountName": "Kas",
+        "type": "Assets",
+        "displayLabel": "101 - Kas"
+      },
+      {
+        "id": 2,
+        "referenceNumber": 102,
+        "accountName": "Bank",
+        "type": "Assets",
+        "displayLabel": "102 - Bank"
+      },
+      {
+        "id": 3,
+        "referenceNumber": 301,
+        "accountName": "Laba Ditahan",
+        "type": "Equity",
+        "displayLabel": "301 - Laba Ditahan"
+      }
+    ]
+  }
+}

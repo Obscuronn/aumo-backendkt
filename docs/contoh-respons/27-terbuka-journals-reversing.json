@@ -1,0 +1,15 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/journals/reversing",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "isPeriodClosed": false,
+    "entries": []
+  }
+}

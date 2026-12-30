@@ -1,0 +1,86 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/journals/closing",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "isPeriodClosed": true,
+    "closingJournal": {
+      "netIncome": 190000.0,
+      "retainedEarningsAccountName": "Laba Ditahan",
+      "groups": [
+        {
+          "title": "",
+          "description": "Closing Revenue Accounts to Income Summary",
+          "lines": [
+            {
+              "accountId": 0,
+              "referenceNumber": "401",
+              "accountName": "Pendapatan Jasa",
+              "debit": 240000.0,
+              "credit": 0
+            },
+            {
+              "accountId": 0,
+              "referenceNumber": "0",
+              "accountName": "Income Summary",
+              "debit": 0,
+              "credit": 240000.0
+            }
+          ],
+          "totalDebit": 240000.0,
+          "totalCredit": 240000.0
+        },
+        {
+          "title": "",
+          "description": "Closing Expense Accounts to Income Summary",
+          "lines": [
+            {
+              "accountId": 0,
+              "referenceNumber": "0",
+              "accountName": "Income Summary",
+              "debit": 50000.0,
+              "credit": 0
+            },
+            {
+              "accountId": 0,
+              "referenceNumber": "501",
+              "accountName": "Beban Listrik",
+              "debit": 0,
+              "credit": 50000.0
+            }
+          ],
+          "totalDebit": 50000.0,
+          "totalCredit": 50000.0
+        },
+        {
+          "title": "",
+          "description": "Closing Income Summary to Retained Earnings",
+          "lines": [
+            {
+              "accountId": 0,
+              "referenceNumber": "0",
+              "accountName": "Income Summary",
+              "debit": 190000.0,
+              "credit": 0
+            },
+            {
+              "accountId": 0,
+              "referenceNumber": "0",
+              "accountName": "Laba Ditahan",
+              "debit": 0,
+              "credit": 190000.0
+            }
+          ],
+          "totalDebit": 190000.0,
+          "totalCredit": 190000.0
+        }
+      ]
+    }
+  }
+}

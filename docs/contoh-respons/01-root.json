@@ -1,0 +1,13 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "service": "AumoFinance API",
+    "status": "Online",
+    "timestamp": "2026-12-30T06:02:56.0723542Z"
+  }
+}

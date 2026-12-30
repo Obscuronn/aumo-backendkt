@@ -1,0 +1,46 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/journals/adjusting",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "isPeriodClosed": false,
+    "entries": [
+      {
+        "id": 3,
+        "transactionNumber": "AJ26010001",
+        "journalType": "Adjusting",
+        "entryDate": "2026-01-15",
+        "createdAt": "2026-01-15T00:00:00Z",
+        "updatedAt": null,
+        "lines": [
+          {
+            "id": 6,
+            "accountId": 5,
+            "accountName": "Beban Listrik",
+            "referenceNumber": "501",
+            "lineDescription": "Contoh baris",
+            "debit": 50000.0,
+            "credit": 0.0,
+            "lineOrder": 0
+          },
+          {
+            "id": 7,
+            "accountId": 1,
+            "accountName": "Kas",
+            "referenceNumber": "101",
+            "lineDescription": "Contoh baris",
+            "debit": 0.0,
+            "credit": 50000.0,
+            "lineOrder": 1
+          }
+        ]
+      }
+    ]
+  }
+}

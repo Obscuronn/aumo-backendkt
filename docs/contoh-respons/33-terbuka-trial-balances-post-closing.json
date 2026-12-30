@@ -1,0 +1,21 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/trial-balances?type=post-closing",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "isPeriodClosed": false,
+    "message": "Accounting period is not closed yet.",
+    "reportTitle": "Neraca Saldo Pasca-Penutupan",
+    "type": "post-closing",
+    "totalDebit": 0,
+    "totalCredit": 0,
+    "isBalanced": true,
+    "rows": []
+  }
+}

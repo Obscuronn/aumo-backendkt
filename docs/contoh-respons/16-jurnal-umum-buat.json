@@ -1,0 +1,34 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "rute": "/api/v1/journal-entry/create",
+    "body": {
+      "journalType": "General",
+      "entryDate": "2026-01-15T00:00:00Z",
+      "createdAt": "2026-01-15T00:00:00Z",
+      "lines": [
+        {
+          "accountId": 1,
+          "debit": 250000,
+          "credit": 0,
+          "lineDescription": "Contoh baris",
+          "lineOrder": 1
+        },
+        {
+          "accountId": 4,
+          "debit": 0,
+          "credit": 250000,
+          "lineDescription": "Contoh baris",
+          "lineOrder": 2
+        }
+      ]
+    }
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "message": "Journal entry GJ26010002 has been posted.",
+    "entryId": 2,
+    "transactionNumber": "GJ26010002"
+  }
+}

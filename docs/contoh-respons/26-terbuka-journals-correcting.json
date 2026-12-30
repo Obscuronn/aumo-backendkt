@@ -1,0 +1,46 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/journals/correcting",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "isPeriodClosed": false,
+    "entries": [
+      {
+        "id": 4,
+        "transactionNumber": "CE26010001",
+        "journalType": "Correcting",
+        "entryDate": "2026-01-20",
+        "createdAt": "2026-12-30T06:02:57.000207Z",
+        "updatedAt": null,
+        "lines": [
+          {
+            "id": 8,
+            "accountId": 4,
+            "accountName": "Pendapatan Jasa",
+            "referenceNumber": "401",
+            "lineDescription": "Correcting GJ26010002: Contoh koreksi - Contoh baris",
+            "debit": 10000.0,
+            "credit": 0.0,
+            "lineOrder": 0
+          },
+          {
+            "id": 9,
+            "accountId": 1,
+            "accountName": "Kas",
+            "referenceNumber": "101",
+            "lineDescription": "Correcting GJ26010002: Contoh koreksi - Contoh baris",
+            "debit": 0.0,
+            "credit": 10000.0,
+            "lineOrder": 1
+          }
+        ]
+      }
+    ]
+  }
+}

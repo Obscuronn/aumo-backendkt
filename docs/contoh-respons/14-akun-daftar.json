@@ -1,0 +1,59 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/chart-of-accounts",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "selectedPeriodName": "January 2026",
+    "accounts": [
+      {
+        "id": 1,
+        "referenceNumber": 101,
+        "accountName": "Kas",
+        "type": "Assets",
+        "role": "CashAndEquivalents",
+        "isActive": true,
+        "balance": 1000000.0
+      },
+      {
+        "id": 2,
+        "referenceNumber": 102,
+        "accountName": "Bank",
+        "type": "Assets",
+        "role": "CashAndEquivalents",
+        "isActive": true,
+        "balance": 500000.0
+      },
+      {
+        "id": 3,
+        "referenceNumber": 301,
+        "accountName": "Laba Ditahan",
+        "type": "Equity",
+        "role": "RetainedEarnings",
+        "isActive": true,
+        "balance": 1500000.0
+      },
+      {
+        "id": 4,
+        "referenceNumber": 401,
+        "accountName": "Pendapatan Jasa",
+        "type": "OperatingIncome",
+        "role": "Default",
+        "isActive": true,
+        "balance": 0
+      },
+      {
+        "id": 5,
+        "referenceNumber": 501,
+        "accountName": "Beban Listrik",
+        "type": "OperatingExpenses",
+        "role": "Default",
+        "isActive": true,
+        "balance": 0
+      }
+    ]
+  }
+}

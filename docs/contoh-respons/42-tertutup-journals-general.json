@@ -1,0 +1,86 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/journals/general",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "isPeriodClosed": true,
+    "entries": [
+      {
+        "id": 1,
+        "transactionNumber": "GJ26010001",
+        "journalType": "General",
+        "entryDate": "2026-01-01",
+        "createdAt": "2026-12-30T06:02:56.533544Z",
+        "updatedAt": null,
+        "lines": [
+          {
+            "id": 1,
+            "accountId": 1,
+            "accountName": "Kas",
+            "referenceNumber": "101",
+            "lineDescription": "Saldo Awal",
+            "debit": 1000000.0,
+            "credit": 0.0,
+            "lineOrder": 0
+          },
+          {
+            "id": 2,
+            "accountId": 2,
+            "accountName": "Bank",
+            "referenceNumber": "102",
+            "lineDescription": "Saldo Awal",
+            "debit": 500000.0,
+            "credit": 0.0,
+            "lineOrder": 1
+          },
+          {
+            "id": 3,
+            "accountId": 3,
+            "accountName": "Laba Ditahan",
+            "referenceNumber": "301",
+            "lineDescription": "Saldo Awal",
+            "debit": 0.0,
+            "credit": 1500000.0,
+            "lineOrder": 2
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "transactionNumber": "GJ26010002",
+        "journalType": "General",
+        "entryDate": "2026-01-15",
+        "createdAt": "2026-01-15T00:00:00Z",
+        "updatedAt": null,
+        "lines": [
+          {
+            "id": 4,
+            "accountId": 1,
+            "accountName": "Kas",
+            "referenceNumber": "101",
+            "lineDescription": "Contoh baris",
+            "debit": 250000.0,
+            "credit": 0.0,
+            "lineOrder": 0
+          },
+          {
+            "id": 5,
+            "accountId": 4,
+            "accountName": "Pendapatan Jasa",
+            "referenceNumber": "401",
+            "lineDescription": "Contoh baris",
+            "debit": 0.0,
+            "credit": 250000.0,
+            "lineOrder": 1
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/periods",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "selectedPeriodId": null,
+    "periods": [
+      {
+        "id": 1,
+        "periodName": "January 2026",
+        "startDate": "2026-01-01T00:00:00Z",
+        "endDate": "2026-01-31T00:00:00Z",
+        "isClosed": false,
+        "isSelected": false
+      }
+    ]
+  }
+}

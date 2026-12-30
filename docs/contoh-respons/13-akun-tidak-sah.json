@@ -1,0 +1,20 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "rute": "/api/v1/chart-of-accounts",
+    "body": {
+      "referenceNumber": 1,
+      "accountName": "",
+      "type": "Salah"
+    }
+  },
+  "status": 400,
+  "respons": {
+    "success": false,
+    "message": "Account name is required.",
+    "errors": [
+      "Account name is required.",
+      "Account category type is invalid."
+    ]
+  }
+}

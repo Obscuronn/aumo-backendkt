@@ -1,0 +1,12 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/journal-entry/next-transaction-number?journalType=General&entryDate=2026-01-15",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "transactionNumber": "GJ26010002"
+  }
+}

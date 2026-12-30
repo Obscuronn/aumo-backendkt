@@ -1,0 +1,20 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/retained-earnings",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "accountName": "Laba Ditahan",
+    "startDate": "2026-01-01T00:00:00Z",
+    "endDate": "2026-01-31T00:00:00Z",
+    "beginningRetainedEarnings": 1500000.0,
+    "netIncome": 190000.0,
+    "dividendsOrDraws": 0,
+    "endingRetainedEarnings": 1690000.0
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "rute": "/api/v1/journal-entry/create",
+    "body": {
+      "journalType": "General",
+      "entryDate": "2026-01-15T00:00:00Z",
+      "createdAt": "2026-01-15T00:00:00Z",
+      "lines": [
+        {
+          "accountId": 1,
+          "debit": 1000,
+          "credit": 0,
+          "lineDescription": "Contoh baris",
+          "lineOrder": 1
+        },
+        {
+          "accountId": 4,
+          "debit": 0,
+          "credit": 900,
+          "lineDescription": "Contoh baris",
+          "lineOrder": 2
+        }
+      ]
+    }
+  },
+  "status": 400,
+  "respons": {
+    "success": false,
+    "message": "Total debit must equal total credit before posting.",
+    "errors": [
+      "Total debit must equal total credit before posting."
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/periods",
+    "body": null
+  },
+  "status": 401,
+  "respons": null
+}

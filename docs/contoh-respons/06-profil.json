@@ -1,0 +1,33 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/auth/me",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "id": "baf5965e-3519-49fc-ba12-b57e7709ce18",
+    "userId": "baf5965e-3519-49fc-ba12-b57e7709ce18",
+    "email": "contoh@aumo.test",
+    "userName": "contoh@aumo.test",
+    "fullName": null,
+    "phoneNumber": null,
+    "avatarUrl": null,
+    "bio": null,
+    "roles": [],
+    "customClaims": [],
+    "success": true,
+    "data": {
+      "id": "baf5965e-3519-49fc-ba12-b57e7709ce18",
+      "userId": "baf5965e-3519-49fc-ba12-b57e7709ce18",
+      "email": "contoh@aumo.test",
+      "userName": "contoh@aumo.test",
+      "fullName": null,
+      "phoneNumber": null,
+      "avatarUrl": null,
+      "bio": null,
+      "roles": [],
+      "customClaims": []
+    }
+  }
+}

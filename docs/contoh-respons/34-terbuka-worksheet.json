@@ -1,0 +1,113 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/worksheet",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "rows": [
+      {
+        "accountId": 1,
+        "referenceNumber": 101,
+        "accountName": "Kas",
+        "type": "Assets",
+        "normalBalanceIsDebit": true,
+        "tbDebit": 1240000.0,
+        "tbCredit": 0,
+        "adjDebit": 0,
+        "adjCredit": 50000.0,
+        "adjTbDebit": 1190000.0,
+        "adjTbCredit": 0,
+        "isDebit": 0,
+        "isCredit": 0,
+        "bsDebit": 1190000.0,
+        "bsCredit": 0
+      },
+      {
+        "accountId": 2,
+        "referenceNumber": 102,
+        "accountName": "Bank",
+        "type": "Assets",
+        "normalBalanceIsDebit": true,
+        "tbDebit": 500000.0,
+        "tbCredit": 0,
+        "adjDebit": 0,
+        "adjCredit": 0,
+        "adjTbDebit": 500000.0,
+        "adjTbCredit": 0,
+        "isDebit": 0,
+        "isCredit": 0,
+        "bsDebit": 500000.0,
+        "bsCredit": 0
+      },
+      {
+        "accountId": 3,
+        "referenceNumber": 301,
+        "accountName": "Laba Ditahan",
+        "type": "Equity",
+        "normalBalanceIsDebit": false,
+        "tbDebit": 0,
+        "tbCredit": 1500000.0,
+        "adjDebit": 0,
+        "adjCredit": 0,
+        "adjTbDebit": 0,
+        "adjTbCredit": 1500000.0,
+        "isDebit": 0,
+        "isCredit": 0,
+        "bsDebit": 0,
+        "bsCredit": 1500000.0
+      },
+      {
+        "accountId": 4,
+        "referenceNumber": 401,
+        "accountName": "Pendapatan Jasa",
+        "type": "OperatingIncome",
+        "normalBalanceIsDebit": false,
+        "tbDebit": 0,
+        "tbCredit": 240000.0,
+        "adjDebit": 0,
+        "adjCredit": 0,
+        "adjTbDebit": 0,
+        "adjTbCredit": 240000.0,
+        "isDebit": 0,
+        "isCredit": 240000.0,
+        "bsDebit": 0,
+        "bsCredit": 0
+      },
+      {
+        "accountId": 5,
+        "referenceNumber": 501,
+        "accountName": "Beban Listrik",
+        "type": "OperatingExpenses",
+        "normalBalanceIsDebit": true,
+        "tbDebit": 0,
+        "tbCredit": 0,
+        "adjDebit": 50000.0,
+        "adjCredit": 0,
+        "adjTbDebit": 50000.0,
+        "adjTbCredit": 0,
+        "isDebit": 50000.0,
+        "isCredit": 0,
+        "bsDebit": 0,
+        "bsCredit": 0
+      }
+    ],
+    "totals": {
+      "tbDebit": 1740000.0,
+      "tbCredit": 1740000.0,
+      "adjDebit": 50000.0,
+      "adjCredit": 50000.0,
+      "adjTbDebit": 1740000.0,
+      "adjTbCredit": 1740000.0,
+      "isDebit": 50000.0,
+      "isCredit": 240000.0,
+      "bsDebit": 1690000.0,
+      "bsCredit": 1500000.0,
+      "netIncome": 190000.0
+    }
+  }
+}

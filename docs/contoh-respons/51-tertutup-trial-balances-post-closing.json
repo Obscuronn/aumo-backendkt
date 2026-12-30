@@ -1,0 +1,54 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/trial-balances?type=post-closing",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "isPeriodClosed": true,
+    "reportTitle": "Neraca Saldo Pasca-Penutupan",
+    "type": "post-closing",
+    "totalDebit": 1690000.0,
+    "totalCredit": 1690000.0,
+    "isBalanced": true,
+    "rows": [
+      {
+        "accountId": "00000001-0000-0000-0000-000000000000",
+        "referenceNumber": "101",
+        "accountName": "Kas",
+        "type": "Assets",
+        "role": "CashAndEquivalents",
+        "normalBalanceIsDebit": true,
+        "netBalance": 1190000.0,
+        "debit": 1190000.0,
+        "credit": 0
+      },
+      {
+        "accountId": "00000002-0000-0000-0000-000000000000",
+        "referenceNumber": "102",
+        "accountName": "Bank",
+        "type": "Assets",
+        "role": "CashAndEquivalents",
+        "normalBalanceIsDebit": true,
+        "netBalance": 500000.0,
+        "debit": 500000.0,
+        "credit": 0
+      },
+      {
+        "accountId": "00000003-0000-0000-0000-000000000000",
+        "referenceNumber": "301",
+        "accountName": "Laba Ditahan",
+        "type": "Equity",
+        "role": "RetainedEarnings",
+        "normalBalanceIsDebit": false,
+        "netBalance": 1690000.0,
+        "debit": 0,
+        "credit": 1690000.0
+      }
+    ]
+  }
+}

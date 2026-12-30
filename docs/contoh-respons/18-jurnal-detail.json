@@ -1,0 +1,46 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/journal-entry/2",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "entry": {
+      "id": 2,
+      "journalType": "General",
+      "entryDate": "2026-01-15T00:00:00Z",
+      "transactionNumber": "GJ26010002",
+      "userId": "00000000-0000-0000-0000-000000000000",
+      "status": "",
+      "isLocked": false,
+      "createdAt": "2026-01-15T00:00:00Z",
+      "updatedAt": null,
+      "lines": [
+        {
+          "id": 4,
+          "accountId": 1,
+          "accountName": "",
+          "referenceNumber": "0",
+          "lineDescription": "Contoh baris",
+          "debit": 250000.0,
+          "credit": 0.0,
+          "lineOrder": 0
+        },
+        {
+          "id": 5,
+          "accountId": 4,
+          "accountName": "",
+          "referenceNumber": "0",
+          "lineDescription": "Contoh baris",
+          "debit": 0.0,
+          "credit": 250000.0,
+          "lineOrder": 1
+        }
+      ],
+      "totalDebit": 250000.0,
+      "totalCredit": 250000.0
+    }
+  }
+}

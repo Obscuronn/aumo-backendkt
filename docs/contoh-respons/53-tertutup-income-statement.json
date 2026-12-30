@@ -1,0 +1,36 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "rute": "/api/v1/reports/income-statement",
+    "body": null
+  },
+  "status": 200,
+  "respons": {
+    "success": true,
+    "hasPeriodSelected": true,
+    "selectedPeriodName": "January 2026",
+    "asOfDate": "2026-01-31T00:00:00Z",
+    "revenueAccounts": [
+      {
+        "referenceNumber": "401",
+        "accountName": "Pendapatan Jasa",
+        "amount": 240000.0
+      }
+    ],
+    "totalRevenue": 240000.0,
+    "expenseAccounts": [
+      {
+        "referenceNumber": "501",
+        "accountName": "Beban Listrik",
+        "amount": 50000.0
+      }
+    ],
+    "totalExpenses": 50000.0,
+    "operatingIncome": 190000.0,
+    "otherIncomeAccounts": [],
+    "otherExpenseAccounts": [],
+    "totalOtherIncome": 0,
+    "totalOtherExpenses": 0,
+    "netIncome": 190000.0
+  }
+}
