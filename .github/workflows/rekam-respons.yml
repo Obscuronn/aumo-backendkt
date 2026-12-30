@@ -1,0 +1,46 @@
+name: Rekam Respons .NET
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/rekam_respons.py, .github/workflows/rekam-respons.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  rekam:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+    env:
+      PG_URL: postgresql://postgres:postgres@localhost:5432/postgres
+      ConnectionStrings__DefaultConnection: Host=localhost;Database=postgres;Username=postgres;Password=postgres
+      Jwt__SigningKey: kunci-sementara-khusus-rekaman-respons-ci-1234567890
+      ASPNETCORE_URLS: http://localhost:5000
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+      - name: Jalankan API
+        run: |
+          dotnet build aumo-finance-main/backend/AumoBackend/AuApi -c Release -o app
+          (cd app && nohup dotnet AumoBackend.dll > ../api.log 2>&1 &)
+          for i in $(seq 60); do curl -sf http://localhost:5000/ && exit 0; sleep 2; done
+          cat api.log; exit 1
+      - name: Rekam
+        run: python3 scripts/rekam_respons.py || { tail -n 80 api.log; exit 1; }
+      - name: Simpan hasil ke repositori
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add docs/contoh-respons
+          git diff --cached --quiet || git commit -m "docs: contoh respons .NET (roadmap 3)"
+          git pull --rebase && git push
